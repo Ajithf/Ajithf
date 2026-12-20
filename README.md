@@ -28,9 +28,9 @@ I focus on understanding data, evaluating models critically and communicating an
 
 A fraud-detection study using a highly imbalanced transaction dataset. The project documents duplicate-row handling, stratified evaluation, SMOTE within the Logistic Regression training pipeline, and a class-weighted Random Forest comparison.
 
-- Reported holdout Random Forest baseline: **95.83% precision, 72.63% recall and 82.63% F1-score**.
-- Includes a professional notebook, exploratory notebook, architecture notes, evaluation report and project website.
-- Results are from one random holdout split; temporal validation and further risk-based evaluation remain future work.
+- Previously reported Random Forest baseline: **95.83% precision, 72.63% recall and 82.63% F1-score**; independent reproduction is still pending because the professional notebook has no saved outputs and the dataset is not in the repository.
+- Includes a professional methodology notebook, exploratory notebook, architecture notes, a transparent evaluation audit and project website.
+- The older exploratory notebook contains a separate leakage-prone experiment; its results should not be used as unbiased holdout evidence.
 
 [Repository](https://github.com/Ajithf/git-init-credit-card-fraud-detection) · [Evaluation report](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/MODEL_EVALUATION_RESULTS.md) · [Project audit](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/PROJECT_AUDIT.md) · [Live project](https://git-init-credit-card-fraud-detection-ajithfs-projects.vercel.app/)
 
