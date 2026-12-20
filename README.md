@@ -1,12 +1,12 @@
-<!-- Executive GitHub profile README for Ajithf -->
+<!-- GitHub profile README for Ajith Francis Santhiyagu -->
 
 <div align="center">
 
 # AJITH FRANCIS SANTHIYAGU
 
-### AI • FINANCE • DATA • SOFTWARE
+### ARTIFICIAL INTELLIGENCE • FINANCE • DATA SCIENCE
 
-**Building at the intersection of intelligent technology and financial decision-making.**
+**Applying machine learning, analytical thinking and financial knowledge to practical problems.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://ajithfrancissanthiyagu.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Ajithf-181717?style=for-the-badge&logo=github)](https://github.com/Ajithf)
@@ -15,69 +15,58 @@
 
 ---
 
-## Professional Profile
+## Professional profile
 
-I am an interdisciplinary postgraduate with an academic background in **Artificial Intelligence** and **International Finance**, combining analytical thinking, technology and financial-market knowledge.
+I have postgraduate education in Artificial Intelligence and International Finance, supported by a Bachelor of Computer Applications and advanced financial-trading training. My interests bring together machine learning, data analysis, financial markets, quantitative research and software development.
 
-My interests include machine learning, financial analytics, quantitative research, risk management and software development. I enjoy turning complex information into clear, practical and data-informed solutions.
+I focus on understanding data, evaluating models critically and communicating analytical findings clearly. My repositories include individual portfolio work and a clearly identified group project.
 
-## Areas of Focus
+## Featured projects
 
-| Domain | Focus |
-|---|---|
-| Artificial Intelligence | Machine learning, applied AI and data-driven modelling |
-| Financial Analytics | Financial markets, derivatives, commodities and risk |
-| Data Science | Data analysis, visualisation and predictive modelling |
-| Software Development | Python, Java, Kotlin and C++ |
-| Quantitative Research | Analytical methods and evidence-led decision-making |
+### 1. Credit Card Fraud Detection
+**Machine Learning • Imbalanced Classification • Model Evaluation**
 
-## Technology & Tools
+A fraud-detection study using a highly imbalanced transaction dataset. The project documents duplicate-row handling, stratified evaluation, SMOTE within the Logistic Regression training pipeline, and a class-weighted Random Forest comparison.
 
-**Programming**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+- Reported holdout Random Forest baseline: **95.83% precision, 72.63% recall and 82.63% F1-score**.
+- Includes a professional notebook, exploratory notebook, architecture notes, evaluation report and project website.
+- Results are from one random holdout split; temporal validation and further risk-based evaluation remain future work.
 
-**Data & Machine Learning**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Research-2F6F8F?style=flat-square)
+[Repository](https://github.com/Ajithf/git-init-credit-card-fraud-detection) · [Evaluation report](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/MODEL_EVALUATION_RESULTS.md) · [Live project](https://git-init-credit-card-fraud-detection-ajithfs-projects.vercel.app/)
 
-**Workflow**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+### 2. Twitter Sentiment Analysis — Group Project
+**Natural Language Processing • Text Classification**
 
-## Selected Projects
+A group-project notebook exploring tweet sentiment through exploratory analysis, word-frequency and hashtag analysis, text preprocessing, Word2Vec, and classical machine-learning classifiers.
 
-### Credit Card Fraud Detection
-Machine-learning project focused on identifying potentially fraudulent transaction patterns.
+The portfolio repository identifies **Ajith Francis Santhiyagu as an individual portfolio contributor**, not the sole author of the group work. It also includes a separately documented TF-IDF training pipeline, model comparison, unit tests and GitHub Actions checks. Dataset-dependent model training still requires the authorised CSV files.
 
-[View repository →](https://github.com/Ajithf/git-init-credit-card-fraud-detection)
+[Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Project methodology and verification status](https://github.com/Ajithf/twitter-sentiment-analysis#readme)
 
-### Twitter Sentiment Analysis
-Natural-language-processing project exploring sentiment classification from text data.
+## Technical areas
 
-*Project details and source code will be added here as the repository is published.*
+- **Programming:** Python, Java, C++
+- **Data analysis:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine learning and NLP:** scikit-learn, imbalanced-learn, TF-IDF, Word2Vec, classification and model evaluation
+- **Financial analysis:** financial markets, derivatives, commodities and risk management
+- **Development workflow:** Git, GitHub, Jupyter and automated testing
 
-## Education & Professional Development
+## Education and professional development
 
 - **MSc International Finance with Industry Year Placement** — Ravensbourne University London
 - **MSc Artificial Intelligence** — University of East London
 - **Bachelor of Computer Applications (BCA)** — Ananda College
 - **VTCT Level 5 Advanced Diploma in Financial Trading** — Educate2Trade
 
-## Connect
+## Professional links
 
 - **Portfolio:** https://ajithfrancissanthiyagu.netlify.app/
 - **GitHub:** https://github.com/Ajithf
-- **LinkedIn:** Add your LinkedIn profile through the GitHub profile's social links.
 
 ---
 
 <div align="center">
 
-*Interested in AI, financial technology, data science and meaningful software projects.*
+*Interested in applied AI, financial technology, quantitative analysis and data-driven software.*
 
 </div>
