@@ -37,9 +37,9 @@ A fraud-detection study using a highly imbalanced transaction dataset. The proje
 ### 2. Twitter Sentiment Analysis — Group Project
 **Natural Language Processing • Text Classification**
 
-A group-project notebook exploring tweet sentiment through exploratory analysis, word-frequency and hashtag analysis, text preprocessing, Word2Vec, and classical machine-learning classifiers.
+A group-project notebook exploring tweet text through exploratory analysis, word-frequency and hashtag analysis, text preprocessing, Word2Vec, and classical classifiers. The supplied files contain two distinct binary tasks: racist/sexist tweet detection (0 = other, 1 = racist/sexist) and Sentiment140 negative/positive polarity (0/4).
 
-The portfolio repository identifies **Ajith Francis Santhiyagu as an individual portfolio contributor**, not the sole author of the group work. It also includes a separately documented TF-IDF training pipeline, model comparison, unit tests and GitHub Actions checks. Dataset-dependent model training still requires the authorised CSV files.
+The portfolio repository identifies **Ajith Francis Santhiyagu as an individual portfolio contributor**, not the sole author of the group work. It also includes a separately documented, AI-assisted TF-IDF pipeline with validation-based model selection, final test evaluation, dataset-specific prediction labels, unit tests and GitHub Actions checks. Dataset-dependent model training and new pipeline performance metrics still require the authorised CSV files.
 
 [Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Project methodology](https://github.com/Ajithf/twitter-sentiment-analysis#readme) · [Contribution and provenance audit](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/CONTRIBUTION_AND_PROVENANCE.md)
 
