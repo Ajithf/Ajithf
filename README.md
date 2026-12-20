@@ -32,7 +32,7 @@ A fraud-detection study using a highly imbalanced transaction dataset. The proje
 - Includes a professional notebook, exploratory notebook, architecture notes, evaluation report and project website.
 - Results are from one random holdout split; temporal validation and further risk-based evaluation remain future work.
 
-[Repository](https://github.com/Ajithf/git-init-credit-card-fraud-detection) · [Evaluation report](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/MODEL_EVALUATION_RESULTS.md) · [Live project](https://git-init-credit-card-fraud-detection-ajithfs-projects.vercel.app/)
+[Repository](https://github.com/Ajithf/git-init-credit-card-fraud-detection) · [Evaluation report](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/MODEL_EVALUATION_RESULTS.md) · [Project audit](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/PROJECT_AUDIT.md) · [Live project](https://git-init-credit-card-fraud-detection-ajithfs-projects.vercel.app/)
 
 ### 2. Twitter Sentiment Analysis — Group Project
 **Natural Language Processing • Text Classification**
@@ -41,7 +41,7 @@ A group-project notebook exploring tweet sentiment through exploratory analysis,
 
 The portfolio repository identifies **Ajith Francis Santhiyagu as an individual portfolio contributor**, not the sole author of the group work. It also includes a separately documented TF-IDF training pipeline, model comparison, unit tests and GitHub Actions checks. Dataset-dependent model training still requires the authorised CSV files.
 
-[Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Project methodology and verification status](https://github.com/Ajithf/twitter-sentiment-analysis#readme)
+[Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Project methodology](https://github.com/Ajithf/twitter-sentiment-analysis#readme) · [Contribution and provenance audit](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/CONTRIBUTION_AND_PROVENANCE.md)
 
 ## Technical areas
 
