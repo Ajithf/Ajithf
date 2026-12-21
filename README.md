@@ -17,9 +17,9 @@
 
 ## Professional profile
 
-I have postgraduate education in Artificial Intelligence and International Finance, supported by a Bachelor of Computer Applications and advanced financial-trading training. My interests bring together machine learning, data analysis, financial markets, quantitative research and software development.
+I combine artificial intelligence, data science and financial analytics to explore practical challenges and support evidence-based decision-making. With postgraduate training in Artificial Intelligence and International Finance, and a foundation in Computer Applications, I bring a multidisciplinary perspective to machine learning, quantitative analysis and financial technology.
 
-I focus on understanding data, evaluating models critically and communicating analytical findings clearly. My repositories include individual portfolio work and a clearly identified group project.
+My focus is on developing reproducible machine-learning workflows, evaluating models against real-world data and translating complex findings into clear, actionable insights. I am particularly interested in fraud detection, natural language processing, financial risk analytics and the application of AI to finance.
 
 ## Featured projects
 
