@@ -43,6 +43,13 @@ The portfolio repository identifies **Ajith Francis Santhiyagu as an individual 
 
 [Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Verified real-data results](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/results/README.md) · [Project methodology](https://github.com/Ajithf/twitter-sentiment-analysis#readme) · [Contribution and provenance audit](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/CONTRIBUTION_AND_PROVENANCE.md) · [Automated checks](https://github.com/Ajithf/twitter-sentiment-analysis/actions/workflows/quality-checks.yml)
 
+## Run the projects
+
+Both repositories include a Python 3.12 reviewer entry point, with committed results visible instantly, a dataset-free synthetic demonstration and an original-data reproduction workflow. The run guides explain installation, data setup, expected outputs, measured runtimes and troubleshooting. No trained artefacts or raw source datasets need to be redistributed for the quick review.
+
+- [Credit Card Fraud Detection — run guide](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/RUN_GUIDE.md) · [Measured runtime](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/results/RUNTIME.md)
+- [Twitter Sentiment Analysis — run guide](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/RUN_GUIDE.md) · [Measured runtime](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/results/RUNTIME.md)
+
 ## Technical areas
 
 - **Programming:** Python, Java, C++
