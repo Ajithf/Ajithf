@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {sentiment,trainFraud,simulate} from '../lib/lab.mjs';
+test('Bayes toy training distinguishes known labels',()=>{assert.equal(sentiment('excellent wonderful great').label,'Positive');assert.equal(sentiment('terrible awful poor').label,'Negative');assert.equal(sentiment('xyzq').label,'Unknown')});
+test('fraud classifier trains and produces deterministic holdout counts',()=>{const m=trainFraud(71),n=trainFraud(71);assert.deepEqual(m.metrics,n.metrics);assert.equal(m.metrics.tp+m.metrics.tn+m.metrics.fp+m.metrics.fn,48);assert.ok(m.predict(1,1,1)>m.predict(0,0,0))});
+test('simulation percentiles stay ordered and change with volatility',()=>{const a=simulate(71,.06,.18),b=simulate(71,.06,.4);assert.equal(a.paths.length,200);assert.ok(a.low.every((v,i)=>v<=a.median[i]&&a.median[i]<=a.high[i]));assert.notDeepEqual(a.high,b.high)});

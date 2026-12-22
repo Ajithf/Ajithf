@@ -41,3 +41,8 @@ See [TESTING.md](TESTING.md) for the evidence and limitations.
 Update profile/content in lib/content.mjs, assistant topics in lib/assistant.mjs, and regenerate the CV if details change. Run tests and build before deploying. Keep dependencies patched.
 
 Created with AI assistance for Ajith Francis Santhiyagu.
+
+## Intelligence Universe upgrade
+Interactive browser-based Naive Bayes (16 hand-labeled example sentences); logistic regression gradient descent (240 generated rows, 48 holdout); hypothetical Monte Carlo geometric Brownian motion (200 paths, 12 months). Demonstrations are educational and separate from repository-reported research metrics. No market forecasts or production fraud claims.
+
+Server builds include an optional OpenAI Responses API grounded paraphrasing integration. Retrieval-only is default. Before enabling, configure OPENAI_API_KEY and OPENAI_MODEL as server-only environment variables, set a provider budget and enforce durable rate limits, then set ENABLE_GENERATIVE_AI=true. Test the model separately; never share credentials in source or browser. If unavailable the route falls back to the cited retrieval answer. The static private Sites release uses the browser-local retrieval guide.
