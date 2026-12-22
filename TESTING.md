@@ -13,3 +13,6 @@ The initial functional preview was inspected in a cloud browser: hero and profes
 The assistant is a deterministic source-grounded retrieval service, not a generative LLM. No API key, user account, private contact data, or persistent storage is needed. The Vercel source supports POST /api/assistant; the private Sites preview uses the same retrieval knowledge in the browser because static hosting does not run the Next.js API route.
 
 The project documentation and credentials were checked against Ajith's supplied CV and public GitHub records, not independently verified with awarding institutions. No production performance, sole group-project authorship, or unverified title is claimed.
+
+## NEXUS edition — 22 December 2026
+21 automated tests cover prior API and ML validation plus XOR learning/loss reduction, activation selection, clustering assignments, source-grounded vector retrieval, evidence-matched skills, allowlisted navigation, and synthetic risk calculations. Package versions checked against npm registry. Generated model outputs are not project results. The local version does not require a paid AI provider. Before enabling optional server generation, configure a durable provider-side or gateway rate limit and budget; no API key is bundled. Keep the deployment access protected and indexing disabled until approval.

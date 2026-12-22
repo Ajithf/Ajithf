@@ -46,3 +46,13 @@ Created with AI assistance for Ajith Francis Santhiyagu.
 Interactive browser-based Naive Bayes (16 hand-labeled example sentences); logistic regression gradient descent (240 generated rows, 48 holdout); hypothetical Monte Carlo geometric Brownian motion (200 paths, 12 months). Demonstrations are educational and separate from repository-reported research metrics. No market forecasts or production fraud claims.
 
 Server builds include an optional OpenAI Responses API grounded paraphrasing integration. Retrieval-only is default. Before enabling, configure OPENAI_API_KEY and OPENAI_MODEL as server-only environment variables, set a provider budget and enforce durable rate limits, then set ENABLE_GENERATIVE_AI=true. Test the model separately; never share credentials in source or browser. If unavailable the route falls back to the cited retrieval answer. The static private Sites release uses the browser-local retrieval guide.
+
+## NEXUS research edition
+- Seven connected portfolio chapters and explicit lite graphics, reduced motion and optional generated ambient audio.
+- XOR backpropagation (6-neuron hidden layer, sigmoid/tanh, configurable epochs and learning rate); inspect actual activations and computed training loss.
+- Seeded k-means clustering and synthetic correlated-return analysis. All generated data remain educational, not measured achievements or investment recommendations.
+- TF-IDF vector retrieval with source rankings, controlled in-page navigation commands, beginner/advanced educational explanations and optional read-aloud speech synthesis.
+- Role description matching is a limited dictionary evidence check, not an employment screening score; text is processed locally.
+- Website uses current pinned Next 16.5.3, React 19.3.1, Three 0.188.0, R3F 9.8.2 (registry checked 22 Dec 2026). No unnecessary runtime packages.
+- Private deployment by default; search engine indexing disabled unless PUBLIC_PORTFOLIO_APPROVED=true. Set this only after explicit publication approval. Separate deployment authentication is essential.
+- Microphone capture, neural embedding service, durable server model rate limits and WebGPU are not enabled. Speech playback uses browser speech synthesis.

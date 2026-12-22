@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {trainXor,cluster,searchEvidence,matchSkills,navigationCommand,financeRisk} from '../lib/intelligence.mjs';
+test('backpropagation learns XOR and reduces loss',()=>{const m=trainXor(1500);assert.ok(m.loss.at(-1)<m.loss[0]);for(const p of m.predictions) assert.equal(Number(p.p>.5),p.target)});
+test('activation settings yield finite results',()=>{const m=trainXor(600,.5,31,'tanh');assert.ok(m.predictions.every(p=>Number.isFinite(p.p)))});
+test('k-means assigns each generated point',()=>{const c=cluster(3);assert.equal(c.labels.length,60);assert.equal(c.centroids.length,3);assert.ok(c.labels.every(x=>x>=0&&x<3));assert.ok(c.inertia>=0)});
+test('retrieval returns ranked evidence with verified URLs',()=>{const r=searchEvidence('fraud detection');assert.equal(r[0].title,'Credit Card Fraud Detection');assert.ok(r.every(x=>x.url.startsWith('https://github.com/')));assert.equal(searchEvidence('zzxqzzx').length,0)});
+test('role matching distinguishes missing evidence without inventing skill',()=>{const r=matchSkills('Python, C++, SQL and Kubernetes');assert.ok(r.find(x=>x.tag==='Python').evidence);assert.equal(r.find(x=>x.tag==='SQL').evidence,null);assert.equal(r.find(x=>x.tag==='Kubernetes').evidence,null)});
+test('only navigation commands are allowlisted',()=>{assert.equal(navigationCommand('Open neural laboratory'),'experiments');assert.equal(navigationCommand('Take me to finance'),'finance');assert.equal(navigationCommand('what is finance'),null);assert.equal(navigationCommand('open https://malicious.invalid'),null)});
+test('synthetic risk outputs are finite and sensitive to weights',()=>{const a=financeRisk(.3,-.2),b=financeRisk(.7,-.2);assert.equal(a.path.length,61);assert.ok(Math.abs(a.correlation)<=1);assert.ok(Number.isFinite(a.volatility));assert.notEqual(a.shockValue,b.shockValue)});
