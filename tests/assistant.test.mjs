@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {answerQuestion} from '../lib/assistant.mjs';
+import {profile,projects,zones} from '../lib/content.mjs';
+test('education keeps ongoing study distinct',()=>{const r=answerQuestion('What degrees has Ajith studied at university?');assert.match(r.answer,/In progress/);assert.match(r.answer,/Ravensbourne/);assert.ok(r.sources.length)});
+test('fraud evaluation includes caveat',()=>{const r=answerQuestion('credit card fraud precision and recall');assert.match(r.answer,/95.83%/);assert.match(r.answer,/not independent prospective/);assert.ok(r.sources[0].url.startsWith('https://github.com/Ajithf/'))});
+test('sentiment preserves group authorship',()=>{const r=answerQuestion('Twitter sentiment polarity');assert.match(r.answer,/Group coursework/);assert.match(r.answer,/AI-assisted/);assert.match(r.answer,/81.96%/)});
+test('reproduction returns actual commands',()=>assert.match(answerQuestion('How do I run the projects and reproduce output?').answer,/python scripts\/run_project.py results/));
+test('unknown information has no fabricated answer',()=>{const r=answerQuestion('astronaut medals');assert.equal(r.matched,false);assert.equal(r.sources.length,0)});
+test('invalid lengths and data types are rejected',()=>{for(const q of [null,'',' '.repeat(400),'x'.repeat(401),{}])assert.equal(answerQuestion(q).matched,false)});
+test('all zones and project sources are unique and safely linked',()=>{assert.equal(new Set(zones.map(z=>z.id)).size,7);assert.equal(projects.length,2);for(const p of projects){assert.ok(p.repo.startsWith('https://github.com/Ajithf/'));assert.ok(p.run.startsWith(p.repo));assert.ok(p.evidence.startsWith(p.repo))}assert.equal(profile.education[0].status,'In progress')});
