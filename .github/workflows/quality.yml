@@ -1,7 +1,7 @@
 name: Portfolio checks
 on:
   push:
-    branches: [main]
+    branches: [portfolio-beyond-intelligence]
   pull_request:
 permissions:
   contents: read
