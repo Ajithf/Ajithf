@@ -43,9 +43,16 @@ The portfolio repository identifies **Ajith Francis Santhiyagu as an individual 
 
 [Repository](https://github.com/Ajithf/twitter-sentiment-analysis) · [Verified real-data results](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/results/README.md) · [Project methodology](https://github.com/Ajithf/twitter-sentiment-analysis#readme) · [Contribution and provenance audit](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/CONTRIBUTION_AND_PROVENANCE.md) · [Automated checks](https://github.com/Ajithf/twitter-sentiment-analysis/actions/workflows/quality-checks.yml)
 
-## Run the projects
+### 3. AJITH — Beyond Intelligence
+**Interactive AI Portfolio • Next.js • Educational ML Labs**
 
-Both repositories include a Python 3.12 reviewer entry point, with committed results visible instantly, a dataset-free synthetic demonstration and an original-data reproduction workflow. The run guides explain installation, data setup, expected outputs, measured runtimes and troubleshooting. No trained artefacts or raw source datasets need to be redistributed for the quick review.
+A separate, AI-assisted portfolio research prototype featuring responsive 3D research environments, source-grounded portfolio retrieval, XOR learning, clustering and synthetic risk demonstrations. The default GitHub profile remains this README; the prototype source and run instructions are maintained on the dedicated `portfolio-beyond-intelligence` branch. The demos use generated/educational data; they are not live market predictions, production research or independent qualifications.
+
+[Source and getting started](https://github.com/Ajithf/Ajithf/tree/portfolio-beyond-intelligence) · [Validation and limitations](https://github.com/Ajithf/Ajithf/blob/portfolio-beyond-intelligence/TESTING.md) · [Automated checks](https://github.com/Ajithf/Ajithf/actions/workflows/quality.yml)
+
+## Run the machine-learning projects
+
+Both machine-learning repositories include a Python 3.12 reviewer entry point, with committed results visible instantly, a dataset-free synthetic demonstration and an original-data reproduction workflow. The run guides explain installation, data setup, expected outputs, measured runtimes and troubleshooting. No trained artefacts or raw source datasets need to be redistributed for the quick review.
 
 - [Credit Card Fraud Detection — run guide](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/RUN_GUIDE.md) · [Measured runtime](https://github.com/Ajithf/git-init-credit-card-fraud-detection/blob/main/results/RUNTIME.md)
 - [Twitter Sentiment Analysis — run guide](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/RUN_GUIDE.md) · [Measured runtime](https://github.com/Ajithf/twitter-sentiment-analysis/blob/main/results/RUNTIME.md)
@@ -60,7 +67,7 @@ Both repositories include a Python 3.12 reviewer entry point, with committed res
 
 ## Education and professional development
 
-- **MSc International Finance with Industry Year Placement** — Ravensbourne University London
+- **MSc International Finance with Industry Year Placement (in progress)** — Ravensbourne University London
 - **MSc Artificial Intelligence** — University of East London
 - **Bachelor of Computer Applications (BCA)** — Ananda College
 - **VTCT Level 5 Advanced Diploma in Financial Trading** — Educate2Trade
