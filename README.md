@@ -8,7 +8,7 @@
 
 **Applying machine learning, analytical thinking and financial knowledge to practical problems.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://ajith-beyond-intelligence.flashylabel8.chatgpt.site/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://ajithfrancis.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Ajithf-181717?style=for-the-badge&logo=github)](https://github.com/Ajithf)
 
 </div>
@@ -48,7 +48,7 @@ The portfolio repository identifies **Ajith Francis Santhiyagu as an individual 
 
 A separate, AI-assisted portfolio research prototype featuring responsive 3D research environments, source-grounded portfolio retrieval, XOR learning, clustering and synthetic risk demonstrations. The default GitHub profile remains this README; the prototype source and run instructions are maintained on the dedicated `portfolio-beyond-intelligence` branch. The demos use generated/educational data; they are not live market predictions, production research or independent qualifications.
 
-[Live professional portfolio](https://ajith-beyond-intelligence.flashylabel8.chatgpt.site/) · [Prototype source and getting started](https://github.com/Ajithf/Ajithf/tree/portfolio-beyond-intelligence) · [Validation and limitations](https://github.com/Ajithf/Ajithf/blob/portfolio-beyond-intelligence/TESTING.md) · [Automated checks](https://github.com/Ajithf/Ajithf/actions/workflows/quality.yml)
+[Live professional portfolio](https://ajithfrancis.com/) · [Prototype source and getting started](https://github.com/Ajithf/Ajithf/tree/portfolio-beyond-intelligence) · [Validation and limitations](https://github.com/Ajithf/Ajithf/blob/portfolio-beyond-intelligence/TESTING.md) · [Automated checks](https://github.com/Ajithf/Ajithf/actions/workflows/quality.yml)
 
 ## Run the machine-learning projects
 
@@ -74,7 +74,7 @@ Both machine-learning repositories include a Python 3.12 reviewer entry point, w
 
 ## Professional links
 
-- **Portfolio:** https://ajith-beyond-intelligence.flashylabel8.chatgpt.site/
+- **Portfolio:** https://ajithfrancis.com/
 - **GitHub:** https://github.com/Ajithf
 
 ---
